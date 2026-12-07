@@ -1,0 +1,9 @@
+# Identifiants de la base : à ne jamais publier
+config.php
+
+# Fichiers d'éditeur et de système
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
